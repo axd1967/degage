@@ -1,6 +1,6 @@
 # Degage
 
-Webpage: https://github.com/axd1967/degage
+Webpage: https://axd1967.github.io/degage
 
 Omdat ik telkens emails moet gaan schrijven en die daarna niet terugvind (of ik moet ze nog maar eens doorsturen ;-) ) ga ik mijn opmerkingen hier condenseren en deze pagina doorsturen.
 
