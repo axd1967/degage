@@ -61,8 +61,8 @@ Ik heb weet van minstens 1 voertuig waar achteruit rijden niet evident is. Dat a
 
 ## 3. eigenaars
 
-### de snelheidszone (meestal Zone 30)
+### de snelheidszone van de standplaats van een vtg (meestal zone 30)
 
-Vermeld op de profielpagina van het voertuig in welke zone wordt vertrokken.
+Vermeld op de profielpagina van het voertuig in welke snelheidszone wordt vertrokken: z30, woonerf, bebouwde kom, ....
 Gebruikers komen bijna per definitie te voet, fiets, openbaar vervoer en weten dus wellicht niet wat de snelheidsbeperking is.
 De database moet een tekstveld (liever dan een numeriek veld) bevatten dat toelaat de zone in te geven. Een tekstveld laat wat meer vrijheid voor speciale gevallen.
