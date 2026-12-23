@@ -61,7 +61,7 @@ Ik heb weet van minstens 1 voertuig waar achteruit rijden niet evident is. Dat a
 
 ## 3. eigenaars
 
-### de zone
+### de snelheidszone (meestal Zone 30)
 
 Vermeld op de profielpagina van het voertuig in welke zone wordt vertrokken.
 Gebruikers komen bijna per definitie te voet, fiets, openbaar vervoer en weten dus wellicht niet wat de snelheidsbeperking is.
