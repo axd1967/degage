@@ -1,5 +1,7 @@
 # Degage
 
+Webpage: https://github.com/axd1967/degage
+
 Omdat ik telkens emails moet gaan schrijven en die daarna niet terugvind (of ik moet ze nog maar eens doorsturen ;-) ) ga ik mijn opmerkingen hier condenseren en deze pagina doorsturen.
 
 De nieuwste opmerkingen komen telkens bovenaan de lijst.
