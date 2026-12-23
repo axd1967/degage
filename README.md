@@ -45,7 +45,6 @@ Ik ben geen eigenaar, dus ik kan niet zien welke extra criteria eigenaars kunnen
 
 ## 2. gebruikers
 
-
 ### achteruit parkeren
 
 Maak er een gewoonte van om achteruit in te parkeren.
@@ -58,6 +57,13 @@ ervaring te hebben met het vtg om het in achteruit in te parkeren
 - in noodgeval kan men snel vertrekken
 
 Ik heb weet van minstens 1 voertuig waar achteruit rijden niet evident is. Dat allemaal omdat vooruit inrijden gemakkelijk is?
+
+Dit zou op https://www.degage.be/7-wintertips-voor-een-vlotte-deelrit/ kunnen vermeld worden.
+
+### varia
+
+- als je de kindersloten activeert of de airbag deactiveert (!!!), probeer alles terug te zetten zoals het was voor de rit
+- zet niet zomaar het start-stop systeem uit (tenzij de eigenaar dit expliciet vraagt?)
 
 ## 3. eigenaars
 
